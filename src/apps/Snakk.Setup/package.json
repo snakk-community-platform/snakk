@@ -4,7 +4,7 @@
     "build:css": "npx @tailwindcss/cli -i Styles/input.css -o wwwroot/css/setup.css --minify"
   },
   "devDependencies": {
-    "@tailwindcss/cli": "^4.3.1",
+    "@tailwindcss/cli": "^4.3.5",
     "daisyui": "^5.7.37"
   }
 }
