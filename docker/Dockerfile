@@ -6,7 +6,7 @@
 # ---------------------------------------------------------------------------
 # Stage 1: Build everything
 # ---------------------------------------------------------------------------
-FROM mcr.microsoft.com/dotnet/sdk:10.0 AS build
+FROM mcr.microsoft.com/dotnet/sdk:11.0 AS build
 
 # Install Node.js 22 (needed for TypeScript + Tailwind CSS + Sass in Snakk.Web)
 RUN apt-get update && apt-get install -y curl && \
