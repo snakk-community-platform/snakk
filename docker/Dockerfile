@@ -90,7 +90,7 @@ RUN dotnet publish services/Snakk.Gateway/Snakk.Gateway.csproj -c Release -o /pu
 # ---------------------------------------------------------------------------
 # Stage 2: Runtime
 # ---------------------------------------------------------------------------
-FROM mcr.microsoft.com/dotnet/aspnet:10.0 AS runtime
+FROM mcr.microsoft.com/dotnet/aspnet:11.0 AS runtime
 
 # Default environment — overridable at runtime via docker-compose or docker run -e
 ENV ASPNETCORE_ENVIRONMENT=Production
